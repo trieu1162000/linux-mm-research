@@ -1,16 +1,16 @@
-C0 Baseline - Tue May 12 20:13:16 GMT 2026
+aivi2:/ # cat /data/local/tmp/c0_results.txt
+C0 Baseline - Tue May 12 21:50:23 GMT 2026
 Kernel: 6.1.145-android14-11-maybe-dirty
 Swap: Filename                          Type            Size            Used            Priority
-/data/local/tmp/swapfile                file            2097148         60160           10
+/data/local/tmp/swapfile                file            2097148         315648          10
 ---
-run=1 latency=704ms swap_used=56576kB psi_before=avg10=0.00 psi_after=avg10=0.00
-run=2 latency=699ms swap_used=56576kB psi_before=avg10=0.00 psi_after=avg10=0.00
-run=3 latency=688ms swap_used=54272kB psi_before=avg10=0.00 psi_after=avg10=0.00
-run=4 latency=706ms swap_used=53760kB psi_before=avg10=0.00 psi_after=avg10=0.00
-run=5 latency=700ms swap_used=53504kB psi_before=avg10=0.00 psi_after=avg10=0.00
-run=6 latency=744ms swap_used=46848kB psi_before=avg10=0.00 psi_after=avg10=0.00
-run=7 latency=689ms swap_used=46080kB psi_before=avg10=0.00 psi_after=avg10=0.00
-run=8 latency=690ms swap_used=46080kB psi_before=avg10=0.00 psi_after=avg10=0.00
-run=9 latency=684ms swap_used=46080kB psi_before=avg10=0.00 psi_after=avg10=0.00
-run=10 latency=706ms swap_used=45824kB psi_before=avg10=0.00 psi_after=avg10=0.00
----
+run=1 state=COLD latency=775ms rss=233760kB vmswap=9192kB swap_delta=9728kB psi_before=avg10=0.00 psi_after=avg10=0.36
+run=2 state=COLD latency=753ms rss=184100kB vmswap=62968kB swap_delta=87296kB psi_before=avg10=1.33 psi_after=avg10=5.65
+run=3 state=COLD latency=886ms rss=182128kB vmswap=62048kB swap_delta=42752kB psi_before=avg10=3.61 psi_after=avg10=4.05
+run=4 state=COLD latency=890ms rss=177124kB vmswap=67144kB swap_delta=48896kB psi_before=avg10=3.79 psi_after=avg10=4.17
+run=5 state=COLD latency=941ms rss=182084kB vmswap=61816kB swap_delta=49408kB psi_before=avg10=2.97 psi_after=avg10=3.08
+run=6 state=COLD latency=914ms rss=180332kB vmswap=62484kB swap_delta=50176kB psi_before=avg10=2.77 psi_after=avg10=2.27
+run=7 state=COLD latency=896ms rss=182328kB vmswap=61760kB swap_delta=48640kB psi_before=avg10=2.35 psi_after=avg10=3.19
+run=8 state=COLD latency=1003ms rss=174000kB vmswap=70668kB swap_delta=49408kB psi_before=avg10=2.98 psi_after=avg10=3.99
+run=9 state=COLD latency=913ms rss=180928kB vmswap=62900kB swap_delta=49664kB psi_before=avg10=3.03 psi_after=avg10=2.75
+run=10 state=COLD latency=926ms rss=180780kB vmswap=63892kB swap_delta=55808kB psi_before=avg10=2.92 psi_after=avg10=3.41
