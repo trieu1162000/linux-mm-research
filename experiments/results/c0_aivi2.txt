@@ -1,0 +1,16 @@
+C0 Baseline - Tue May 12 20:13:16 GMT 2026
+Kernel: 6.1.145-android14-11-maybe-dirty
+Swap: Filename                          Type            Size            Used            Priority
+/data/local/tmp/swapfile                file            2097148         60160           10
+---
+run=1 latency=704ms swap_used=56576kB psi_before=avg10=0.00 psi_after=avg10=0.00
+run=2 latency=699ms swap_used=56576kB psi_before=avg10=0.00 psi_after=avg10=0.00
+run=3 latency=688ms swap_used=54272kB psi_before=avg10=0.00 psi_after=avg10=0.00
+run=4 latency=706ms swap_used=53760kB psi_before=avg10=0.00 psi_after=avg10=0.00
+run=5 latency=700ms swap_used=53504kB psi_before=avg10=0.00 psi_after=avg10=0.00
+run=6 latency=744ms swap_used=46848kB psi_before=avg10=0.00 psi_after=avg10=0.00
+run=7 latency=689ms swap_used=46080kB psi_before=avg10=0.00 psi_after=avg10=0.00
+run=8 latency=690ms swap_used=46080kB psi_before=avg10=0.00 psi_after=avg10=0.00
+run=9 latency=684ms swap_used=46080kB psi_before=avg10=0.00 psi_after=avg10=0.00
+run=10 latency=706ms swap_used=45824kB psi_before=avg10=0.00 psi_after=avg10=0.00
+---
