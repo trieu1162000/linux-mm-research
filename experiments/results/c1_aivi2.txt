@@ -1,0 +1,23 @@
+C1 Oracle (zram only — fast tier ceiling) - Thu May 14 07:48:47 GMT 2026
+Device: aivi2
+Kernel: 6.1.145-android14-11-maybe-dirty
+App: com.android.vending
+MemLimitPct: 30%  Bytes: 65964032
+Swap: zram0 only (priority=100), swapfile disabled
+---
+run=1 state=COLD latency=853ms rss=219004kB vmswap=13700kB zram_delta=29440kB psi_before=avg10=0.54 psi_after=avg10=0.36
+run=2 state=COLD latency=838ms rss=215972kB vmswap=15364kB zram_delta=22272kB psi_before=avg10=0.32 psi_after=avg10=0.26
+run=3 state=COLD latency=808ms rss=214012kB vmswap=19812kB zram_delta=24320kB psi_before=avg10=0.26 psi_after=avg10=0.54
+run=4 state=COLD latency=819ms rss=216728kB vmswap=16396kB zram_delta=20224kB psi_before=avg10=0.36 psi_after=avg10=0.42
+run=5 state=COLD latency=797ms rss=217536kB vmswap=16864kB zram_delta=20224kB psi_before=avg10=0.28 psi_after=avg10=0.18
+run=6 state=COLD latency=894ms rss=214240kB vmswap=20316kB zram_delta=29184kB psi_before=avg10=0.10 psi_after=avg10=0.25
+run=7 state=COLD latency=841ms rss=210432kB vmswap=21768kB zram_delta=28416kB psi_before=avg10=0.16 psi_after=avg10=0.11
+run=8 state=COLD latency=843ms rss=212884kB vmswap=20832kB zram_delta=28416kB psi_before=avg10=0.18 psi_after=avg10=0.30
+run=9 state=COLD latency=773ms rss=214240kB vmswap=18952kB zram_delta=28672kB psi_before=avg10=0.16 psi_after=avg10=0.13
+run=10 state=COLD latency=803ms rss=213944kB vmswap=20320kB zram_delta=28160kB psi_before=avg10=0.43 psi_after=avg10=0.47
+---
+SUMMARY
+mean=826.9ms  stdev=34.2ms  min=773ms  max=894ms
+zram_delta: ~20-29MB per run (pages landing in zram)
+vmswap: ~14-22MB (compressed from ~65MB swapfile equivalent)
+PSI: 0.10-0.54 (vs C0: 1.65-1.99)
