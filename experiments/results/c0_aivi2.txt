@@ -1,16 +1,23 @@
-aivi2:/ # cat /data/local/tmp/c0_results.txt
-C0 Baseline - Tue May 12 21:50:23 GMT 2026
+C0 Baseline - Tue May 18 17:18:53 GMT 2026
+Device: aivi2
+App: com.android.vending (com.google.android.finsky.carmainactivity.MainActivity)
 Kernel: 6.1.145-android14-11-maybe-dirty
-Swap: Filename                          Type            Size            Used            Priority
-/data/local/tmp/swapfile                file            2097148         315648          10
+MemLimitPct: 30%  Bytes: 54032384  (main PID RSS: 175888kB)
+Swap: /data/local/tmp/swapfile (file, 2GB, priority=10)  [no zram]
 ---
-run=1 state=COLD latency=775ms rss=233760kB vmswap=9192kB swap_delta=9728kB psi_before=avg10=0.00 psi_after=avg10=0.36
-run=2 state=COLD latency=753ms rss=184100kB vmswap=62968kB swap_delta=87296kB psi_before=avg10=1.33 psi_after=avg10=5.65
-run=3 state=COLD latency=886ms rss=182128kB vmswap=62048kB swap_delta=42752kB psi_before=avg10=3.61 psi_after=avg10=4.05
-run=4 state=COLD latency=890ms rss=177124kB vmswap=67144kB swap_delta=48896kB psi_before=avg10=3.79 psi_after=avg10=4.17
-run=5 state=COLD latency=941ms rss=182084kB vmswap=61816kB swap_delta=49408kB psi_before=avg10=2.97 psi_after=avg10=3.08
-run=6 state=COLD latency=914ms rss=180332kB vmswap=62484kB swap_delta=50176kB psi_before=avg10=2.77 psi_after=avg10=2.27
-run=7 state=COLD latency=896ms rss=182328kB vmswap=61760kB swap_delta=48640kB psi_before=avg10=2.35 psi_after=avg10=3.19
-run=8 state=COLD latency=1003ms rss=174000kB vmswap=70668kB swap_delta=49408kB psi_before=avg10=2.98 psi_after=avg10=3.99
-run=9 state=COLD latency=913ms rss=180928kB vmswap=62900kB swap_delta=49664kB psi_before=avg10=3.03 psi_after=avg10=2.75
-run=10 state=COLD latency=926ms rss=180780kB vmswap=63892kB swap_delta=55808kB psi_before=avg10=2.92 psi_after=avg10=3.41
+run=1  state=COLD latency=972ms  rss=175428kB vmswap=66732kB swap_delta=66732kB psi_before=avg10=1.96 psi_after=avg10=3.67
+run=2  state=COLD latency=964ms  rss=172692kB vmswap=68236kB swap_delta=68236kB psi_before=avg10=1.41 psi_after=avg10=2.97
+run=3  state=COLD latency=789ms  rss=181300kB vmswap=61872kB swap_delta=61872kB psi_before=avg10=1.66 psi_after=avg10=1.72
+run=4  state=COLD latency=946ms  rss=177608kB vmswap=64664kB swap_delta=64664kB psi_before=avg10=1.88 psi_after=avg10=4.70
+run=5  state=COLD latency=862ms  rss=175388kB vmswap=65400kB swap_delta=65400kB psi_before=avg10=1.75 psi_after=avg10=3.16
+run=6  state=COLD latency=871ms  rss=174020kB vmswap=66748kB swap_delta=66748kB psi_before=avg10=1.79 psi_after=avg10=2.74
+run=7  state=COLD latency=970ms  rss=176080kB vmswap=64156kB swap_delta=64156kB psi_before=avg10=1.75 psi_after=avg10=2.15
+run=8  state=COLD latency=772ms  rss=171364kB vmswap=70516kB swap_delta=70516kB psi_before=avg10=1.84 psi_after=avg10=4.04
+run=9  state=COLD latency=939ms  rss=175204kB vmswap=65688kB swap_delta=65688kB psi_before=avg10=1.94 psi_after=avg10=2.93
+run=10 state=COLD latency=888ms  rss=169316kB vmswap=72824kB swap_delta=72824kB psi_before=avg10=1.75 psi_after=avg10=3.89
+---
+SUMMARY
+mean=897.3ms  stdev=73.7ms  min=772ms  max=972ms
+rss: ~165.3MB - 177.1MB (avg: 171.2MB)
+vmswap / swap_delta: ~60.4MB - 71.1MB
+PSI Before (avg10): 1.41 - 1.96 
